@@ -31,7 +31,7 @@ Now that we have installed EIM, let's install ESP-IDF using it.
 
 ## Install ESP-IDF VS Code Extension
 
-We use this extension as a high-level wrapper for ESP-IDF. Most times, we do not use ESP-IDF directly. For example, if we need to compile our source code, we ask the extension to do it, which uses the ESP-IDF we just installed internally to to compile the source code.
+We use this extension as a high-level wrapper for ESP-IDF. Most times, we do not use ESP-IDF directly. For example, if we need to compile our source code, we ask the extension to do it, which uses the ESP-IDF we just installed internally to compile the source code.
 
 Install the extension named "ESP-IDF" by "Espressif Systems" in VS Code.
 
@@ -43,7 +43,7 @@ Click "Activate Anyway". This will activate the extension.
 
 ### Verify installation
 
-Use the shortcut `Ctrl + Shift + P` to open the **command palette** (remember this shortcut, we are going to use it a lot). Inside the command palette, search `ESP-IDF`. You will see many entries which start with `ESP-IDF:`. Those commands are provided my the ESP-IDF extension. These commands are what we use for almost everything.
+Use the shortcut `Ctrl + Shift + P` to open the **command palette** (remember this shortcut, we are going to use it a lot). Inside the command palette, search `ESP-IDF`. You will see many entries which start with `ESP-IDF:`. Those commands are provided by the ESP-IDF extension. These commands are what we use for almost everything.
 
 ## Test your knowledge
 
