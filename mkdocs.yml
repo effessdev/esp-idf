@@ -82,3 +82,4 @@ nav:
       - Mutexes: basics/mutexes.md
       - Hardware Interrupts: basics/hardware-interrupts.md
       - Structuring Your Project: basics/multiple-files.md
+      - Thanks: thanks.md

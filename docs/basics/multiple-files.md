@@ -260,9 +260,3 @@ idf_component_register(
 ```
 
 ESP-IDF automatically discovers components inside the `components` directory (that means we don't have to tell "I put my components in `components` folder"). This structure keeps code organized, makes components reusable, and helps us manage dependencies as the project grows.
-
----
-
-<p style="text-align: center;">
-  <a href="/esp-idf/thanks"><strong>Next chapter: Thanks 😊</strong></a>
-</p>
