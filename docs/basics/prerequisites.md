@@ -12,6 +12,6 @@ You need familiarity with only basic C syntax and programming concepts. You can 
 
 ## Version control using Git and GitHub
 
-Check out [this tutorial](https://www.freecodecamp.org/news/git-and-github-for-beginners/) to learn Git & GitHub. Skip it if you are already familiar.
+This is optional, but **highly recommended** because having a version control lets you experiment with the code without worrying about breaking anything. Check out [this tutorial](https://www.freecodecamp.org/news/git-and-github-for-beginners/) to learn Git & GitHub. Skip it if you are already familiar.
 
 If everything is set up, let's start!
