@@ -1,7 +1,7 @@
 
 # Thanks 😊
 
-Congratulations for completing the course! The next step is learning to navigate the official documentation. Get comfortable looking things up whenever you need to. Here is the link to the official docs. Go ahead and explore!
+Congratulations for completing the tutorial! The next step is learning to navigate the official documentation. Get comfortable looking things up whenever you need to. Here is the link to the official docs. Go ahead and explore!
 
 <https://docs.espressif.com/projects/esp-idf/en/stable/esp32/index.html>
 

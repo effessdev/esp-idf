@@ -80,4 +80,4 @@ Here are the key points:
 - Higher priority tasks block lower priority tasks. Lower priority tasks can only execute if higher priority tasks stop (temporarily or permanently).
 - If both tasks have the same priority, they run in parallel.
 
-We will be creating programs with multiple tasks later in the course!
+We will be creating programs with multiple tasks later in the tutorial!

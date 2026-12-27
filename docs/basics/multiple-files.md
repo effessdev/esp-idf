@@ -80,7 +80,7 @@ We'll later cover what `idf_component_register` means. For now, let's just get t
 
 ## Step 3: Add `PRIV_REQUIRES` to `main/CMakeLists.txt`
 
-Our `led.c` uses `#include "driver/gpio.h"`. This requires a component named `esp_driver_gpio`. We will cover what components are later in the course. For now, let's add it:
+Our `led.c` uses `#include "driver/gpio.h"`. This requires a component named `esp_driver_gpio`. We will cover what components are later in the tutorial. For now, let's add it:
 
 ```cmake
 idf_component_register(SRCS "main.c" "led.c"
@@ -199,7 +199,7 @@ void led_toggle(void);
 ## For even bigger projects
 
 !!! warning "The following section was made in a hurry 🏃"
-    Because I didn't get enough time (sorry 😢), I wasn't able to complete the following section up to the standards of the rest of the course. But including it here anyway since I wasn't comfortable with completely omitting it. If you want to learn about ESP-IDF components in detail, please check out [this page from the official documentation](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/build-system.html), but **only after reading the following section** (the official docs are not as good as my course lol but it's wayy more detailed).
+    Because I didn't get enough time (sorry 😢), I wasn't able to complete the following section up to the standards of the rest of the tutorial. But including it here anyway since I wasn't comfortable with completely omitting it. If you want to learn about ESP-IDF components in detail, please check out [this page from the official documentation](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/build-system.html), but **only after reading the following section** (the official docs are not as good as my tutorial 😁 but it's wayy more detailed).
 
 As our project grows, we can organize related files into separate _components_ instead of keeping everything in the `main` folder.
 
@@ -235,7 +235,7 @@ idf_component_register(
 )
 ```
 
-So, before including any headers, search on Google which component we have to add in `PRIV_REQUIRES` to include that specific header in your specific ESP-IDF version (in this course, version 6).
+So, before including any headers, search on Google which component we have to add in `PRIV_REQUIRES` to include that specific header in your specific ESP-IDF version (in this tutorial, version 6).
 
 We put the header file in the `include` folder, right? So, we have to add `INCLUDE_DIRS "include"` too. This makes it equivalent to putting the header directly in the component (next to `led.c`). Update it like this:
 

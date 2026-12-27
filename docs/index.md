@@ -1,6 +1,6 @@
 # Welcome!
 
-This is a 100% free & ad-free **embedded systems development course** focusing on the ESP32 and the native ESP-IDF framework. Learn at your own pace, with zero distractions!
+This is a 100% free, ad-free, hands-on **embedded systems development tutorial** focusing on the ESP32 and the native ESP-IDF framework. Learn at your own pace, with zero distractions!
 
 ## What you need
 
@@ -12,7 +12,7 @@ This is a 100% free & ad-free **embedded systems development course** focusing o
 
 ## OS Compatibility
 
-The course is designed for **Windows and Linux**. macOS users can follow along too, but the [Installation](getting-started/install.md) chapter may require some additional adjustments.
+The tutorial is designed for **Windows and Linux**. macOS users can follow along too, but the [Installation](getting-started/install.md) chapter may require some additional adjustments.
 
 ## What makes this different
 
@@ -24,8 +24,8 @@ ESP32 microcontrollers are cheap, and comes with WiFi and Bluetooth bulit-in. Ex
 
 ## Why ESP-IDF Over Arduino Core
 
-Since the purpose of this course is to learn embedded systems, using a low level framework like ESP-IDF is benefitial as it exposes many details that Arduino Core abstracts away. ESP-IDF is designed for commercial-grade products rather than simple hobby prototypes.
+Since the purpose of this tutorial is to learn embedded systems, using a low level framework like ESP-IDF is benefitial as it exposes many details that Arduino Core abstracts away. ESP-IDF is designed for commercial-grade products rather than simple hobby prototypes.
 
-## Is this course AI-generated?
+## Is this tutorial AI-generated?
 
-No. [Click here](why-not-ai.md) to learn why this is not AI-generated, this course was made, and what it prioritizes.
+No. [Click here](why-not-ai.md) to learn why this is not AI-generated, this tutorial was made, and what it prioritizes.

@@ -1,10 +1,10 @@
-# ESP-IDF Course
+# esp-idf
 
 Click the link below to visit the website.
 
 https://effessdev.github.io/esp-idf
 
-## Course map (internal)
+## Tutorial map (internal)
 
 - **Getting started**
     - **Installation:** Install ESP-IDF and ESP-IDF VS Code extension.
